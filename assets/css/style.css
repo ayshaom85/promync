@@ -1,0 +1,385 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+header {
+  background-color: rgba(71, 73, 74, 0.114);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 20px;
+  position: relative;
+}
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+ 
+.menu li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+ 
+
+ 
+#menu-toggle {
+  display: none;
+}
+ 
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+ 
+.menu-icon span {
+  height: 3px;
+  width: 25px;
+  background: white;
+  margin: 4px 0;
+  transition: 0.3s;
+}
+li {
+  list-style: none;
+  color: white;
+}
+a {
+  text-decoration: none;
+}
+.bg {
+  background-image: url("./image/5S0A6581\ copy\ 1.jpg");
+  height: 700px;
+  background-size: cover;
+}
+.banner-section {
+  color: rgb(255, 255, 255);
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.permanent-marker-regular {
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 55px;
+}
+.lato-b {
+  font-family: "Lato", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  padding-top: 20px;
+  text-align: center;
+}
+.lato {
+  font-family: "Lato", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  padding-top: 20px;
+  text-align: center;
+}
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  letter-spacing: 0%;
+  font-size: 36px;
+  flex-wrap: wrap;
+}
+.container {
+  margin-top: 80px;
+  margin-bottom: 80px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.second-section {
+  width: 700px;
+}
+.left-right-section {
+  margin-top: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+.left-section img {
+  width: 600px;
+}
+.right-section {
+  color: white;
+  text-align: start;
+  width: 60%;
+  padding: 80px;
+}
+.heading3 {
+  text-align: center;
+  padding-top: 40px;
+}
+.container-div {
+  background-color: #f8f2e7;
+}
+.head {
+  color: #000;
+}
+.para {
+  color: #000;
+}
+.container-flex {
+  padding: 60px;
+  display: flex;
+  justify-content: space-around;
+  
+}
+.container-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+.bg-img {
+  padding: 70px;
+  text-align: center;
+  background-image: url(./image/blurred\ bg3.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.products-section {
+  margin: 0;
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f6efe4;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.section-desc {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.products-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  width: 100%;
+  max-width: 320px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+.bottum {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.icon-left {
+  margin-top: 80px;
+  text-decoration: none;
+}
+#promo {
+  background-color: #ffffff !important;
+}
+.promo-container {
+  margin-top: 80px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+.btn {
+  margin-top: 20px;
+  border-radius: 50%;
+  border: 20px;
+  border-color: #100f0f;
+}
+.footer-section {
+  margin-top: 80px;
+  padding: 40px;
+  background: #000;
+  color: #fff;
+  padding-bottom: 10px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.footer-icons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none;
+}
+.footer-icons a {
+  color: #ffffff;
+}
+.left-div a {
+  color: #fff;
+}
+input {
+  margin: 10px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid white;
+}
+label a {
+  text-decoration: underline;
+  color: #ffffff;
+}
+.right button {
+  height: 34px;
+  border: 1px solid white;
+  background-color: transparent;
+  border-radius: 20px;
+  color: #ffffff;
+  padding: 10px;
+}
+.class-container {
+  margin-top: 20px;
+  margin-bottom: 4px;
+}
+.left-div {
+  line-height: 20px;
+}
+
+.footer-left {
+  margin-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.contact-list {
+  margin-top: 20px;
+  line-height: 30px;
+}
+
+.footer-right {
+  width: 50%;
+  display: flex;
+  justify-content: space-around;
+  gap: 50px;
+  line-height: 20px;
+}
+.shortcut {
+  margin-top: 20px;
+  line-height: 30px;
+}
+.connect {
+  margin-top: 20px;
+  line-height: 30px;
+}
+.copyright {
+  margin-top: 30px;
+}
+
+@media (max-width: 768px) {
+  .menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 60%;
+    background: #3e3d3d59;
+    flex-direction: column;
+    display: none;
+    margin: 30px;
+  }
+ 
+  .menu li {
+    text-align: center;
+    border: none;
+  }
+ 
+  .menu-icon {
+    display: flex;
+  }
+ 
+  #menu-toggle:checked ~ .menu {
+    display: flex;
+  }
+  .permanent-marker-regular {
+    text-align: center;
+    font-size: 25px;
+  }
+  .lato-b {
+    text-align: center;
+  }
+  .left-section img {
+    width: 100%;
+  }
+  .container-section {
+    flex-wrap: wrap;
+  }
+  .container-flex {
+  flex-wrap: wrap;
+}
+.container-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+  .left-right-section {
+    flex-wrap: wrap;
+  }
+  .container-flex {
+    padding: 0px;
+    margin-top: 20px;
+    padding-bottom: 30px;
+    gap: 30px;
+  }
+  .footer-right {
+  flex-wrap: wrap;
+}
+}
